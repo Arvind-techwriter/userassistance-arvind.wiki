@@ -1,3 +1,4 @@
+# Calculating in the calculator application
 A calculator is used to do arithmetic operations such as addition, subtraction, multiplication, and division. 
 
 1. Go to the Calculator application.
